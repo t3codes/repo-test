@@ -1,0 +1,1 @@
+PRODUTO-0010 reteste automacao github kanban apos correcao das URLs do app
